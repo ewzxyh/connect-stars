@@ -175,7 +175,7 @@ export const MovieGraph = forwardRef<MovieGraphRef, MovieGraphProps>(
         <CytoscapeComponent
           elements={CytoscapeComponent.normalizeElements(initialElements)}
           style={{ width: "100%", height: "100%" }}
-          stylesheet={stylesheet}
+          stylesheet={stylesheet as unknown as cytoscape.StylesheetJsonBlock[]}
           layout={layout}
           cy={(cy) => {
             cyRef.current = cy;
